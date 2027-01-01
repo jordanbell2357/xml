@@ -20,3 +20,8 @@ $ sed -e 's|<ServiceDeliveryPoint>|<serviceDeliveryPoint>|g' \
   | xmllint --noout --schema usage.xsd -
 - validates
 ```
+
+```bash
+sed -e 's|<ServiceDeliveryPoint>|<serviceDeliveryPoint>|g' \
+    -e 's|</ServiceDeliveryPoint>|</serviceDeliveryPoint>|g' TestGBDataThirteenMonthsBinnedDailyWCost.xml > TestGBDataThirteenMonthsBinnedDailyWCost_corrected.xml
+```
